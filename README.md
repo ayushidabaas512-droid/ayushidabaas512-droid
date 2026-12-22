@@ -1,89 +1,144 @@
-# AYUSHI DABAAS
-
-### Data Analyst · Business Analyst · Aspiring Data Engineer
-
-*Turning data into clear insights and practical solutions.*
-
-<br/>
-
-![SQL](https://img.shields.io/badge/SQL-0F766E?style=for-the-badge&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-065F46?style=for-the-badge&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-047857?style=for-the-badge&logo=postgresql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-166534?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power%20BI](https://img.shields.io/badge/Power_BI-14532D?style=for-the-badge&logo=powerbi&logoColor=white)
-
-</div>
-
----
-
-## About
-
-I’m a Computer Science graduate interested in using data, analytical thinking and technology to solve practical problems. I’m building my skills across data analysis, business analysis and data engineering, with a focus on writing SQL, working with Python and understanding how data supports better decisions.
-
-- 🎓 B.Tech in Computer Science and Engineering — Echelon Institute of Technology
-- 📍 Faridabad, Haryana, India
-- 🔎 Interested in entry-level Data Analyst, Business Analyst and Data Engineering opportunities
-- 🌱 Continuously learning through hands-on projects and practical problem-solving
-
-## Skills & Tools
-
-| Area | Tools and concepts |
-|---|---|
-| Data analysis | SQL, Python, Excel, data cleaning and exploratory analysis |
-| Databases | PostgreSQL, SQLite, relational database design, joins and aggregations |
-| Visualisation | Power BI and basic Python charting |
-| Development | Git, GitHub, Python, FastAPI, React and TypeScript (project exposure) |
-| Analysis | Business questions, requirements understanding and workflow analysis |
-
-*This list reflects my current learning and project exposure, not a claim of expert-level proficiency in every tool.*
-
-## Projects
-
-### 1. Online Bookstore — SQL & PostgreSQL
-
-A relational database learning project built around book, customer and order datasets.
-
-- Designed related Books, Customers and Orders tables using primary and foreign keys.
-- Practised filtering, joins, grouping, aggregation and business-style SQL questions.
-- Added PostgreSQL setup and CSV import guidance.
-
-**Tech:** PostgreSQL · SQL · CSV
-
-[View repository](https://github.com/ayushidabaas512-droid/Online_Bookstore)
-
-### 2. Expense Tracker — Python Desktop Application
-
-A Python and Tkinter learning project with a local SQLite database.
-
-- Explores desktop UI development and database-backed application workflows.
-- Includes expense and budget-related modules, chart helpers and report utilities.
-- Currently a work in progress; database architecture and authentication require further review.
-
-**Tech:** Python · Tkinter · SQLite · Matplotlib
-
-*This repository is private and is not presented as a public demo.*
-
-### 3. Resume Builder — In progress
-
-I’m preparing the project source for review and a reproducible setup. I’ll add its verified features, screenshots and technology stack here after the source code has been checked and the application can be run.
-
-## Current Focus
-
-- Strengthening SQL, Python and data analysis fundamentals.
-- Practising data cleaning, exploratory analysis and communicating findings.
-- Learning how to translate business requirements into useful technical solutions.
-- Building projects with clear documentation, reproducible setup steps and responsible data handling.
-
-## GitHub Activity
-
-I use GitHub to document my learning, practise version control and share projects as they become ready for review.
-
----
+<!--
+  Portfolio-inspired GitHub profile README.
+  Visual direction: deep charcoal + emerald green.
+  Inspired by saadpasta/developerFolio's portfolio-first layout, adapted for analytics.
+-->
 
 <div align="center">
 
-**Thanks for visiting my profile!**
+# AYUSHI DABAAS
 
-*Always learning. Building with purpose. Improving one project at a time.*
+### DATA ANALYST · BUSINESS ANALYST · ASPIRING DATA ENGINEER
+
+**Turning data into clear insights and practical solutions.**
+
+<br/>
+
+<a href="https://github.com/ayushidabaas512-droid">
+  <img src="https://img.shields.io/badge/GitHub-Profile-064E3B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
+</a>
+<a href="https://github.com/ayushidabaas512-droid?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore-Projects-047857?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects"/>
+</a>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1F18&height=3&section=header" alt=""/>
+
+</div>
+
+## About Me
+
+I'm a Computer Science graduate building practical skills at the intersection of **data, business and technology**. I enjoy exploring datasets, understanding business questions and turning information into something useful.
+
+- 🎓 B.Tech, Computer Science & Engineering — Echelon Institute of Technology
+- 📍 Faridabad, Haryana, India
+- 🎯 Exploring entry-level opportunities in Data Analytics, Business Analysis and Data Engineering
+- 🌱 Currently strengthening SQL, Python, Excel, Power BI and database fundamentals
+- 🤝 Interested in projects that connect technical work with real business needs
+
+## What I Work With
+
+<div align="center">
+
+| Data & Analysis | Databases | Visualisation | Development |
+|:---:|:---:|:---:|:---:|
+| SQL · Python · Excel | PostgreSQL · SQLite | Power BI · Matplotlib | Git · GitHub · FastAPI |
+| Data cleaning · EDA | Joins · Aggregations | Dashboards · Reporting | React · TypeScript |
+
+</div>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,sqlite,git,github,vscode&theme=dark" alt="Technology icons"/>
+</p>
+
+*Skills reflect my current learning and hands-on project exposure. I'm continuously improving through practice.*
+
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📚 Online Bookstore — SQL
+
+A relational database project using book, customer and order datasets.
+
+- Relational tables with primary and foreign keys
+- SQL filtering, joins, grouping and aggregations
+- Business-style questions and CSV import workflow
+
+**Tools:** PostgreSQL · SQL · CSV
+
+[View project →](https://github.com/ayushidabaas512-droid/Online_Bookstore)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧾 Expense Tracker — Python
+
+A desktop application project exploring database-backed workflows.
+
+- Python desktop UI and local database concepts
+- Expense and budget modules
+- Charts and report utilities
+
+**Tools:** Python · Tkinter · SQLite
+
+<sub>Private repository — not presented as a public demo.</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📝 AI Resume Builder — In Progress
+
+A project focused on resume creation and job-application support.
+
+- Source snapshot is under review
+- Documentation and safe publication are in progress
+- Features will be listed after verification
+
+**Planned stack:** Next.js · React · TypeScript
+
+[View repository →](https://github.com/ayushidabaas512-droid/Resume_Builder)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔍 Current Learning
+
+Building a stronger foundation for analytics and data workflows.
+
+- SQL queries and relational modelling
+- Python for data handling
+- Excel and Power BI reporting
+- Translating business needs into analytical questions
+
+</td>
+</tr>
+</table>
+
+## GitHub at a Glance
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ayushidabaas512-droid&show_icons=true&hide_border=true&bg_color=0D1117&title_color=34D399&icon_color=10B981&text_color=D1FAE5&ring_color=10B981" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushidabaas512-droid&layout=compact&hide_border=true&bg_color=0D1117&title_color=34D399&text_color=D1FAE5" alt="Most used languages"/>
+</div>
+
+<div align="center">
+  <img width="95%" src="https://streak-stats.demolab.com?user=ayushidabaas512-droid&hide_border=true&background=0D1117&ring=10B981&fire=34D399&currStreakLabel=34D399&sideLabels=D1FAE5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="GitHub contribution streak"/>
+</div>
+
+## Let's Connect
+
+I'm open to connecting with people working in analytics, business intelligence and data engineering, and to learning from practical projects and feedback.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub- ayushidabaas512--droid-064E3B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayushidabaas512-droid)
+
+<br/>
+
+*Thanks for stopping by — let's turn questions into insights.*
 
 </div>
