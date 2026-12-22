@@ -14,7 +14,7 @@
 
 <br/>
 
-<a href="https://ayushidabaas512-droid.github.io/">
+<a href="https://ayushidabaas512-droid.github.io/ayushidabaas512-droid/">
   <img src="https://img.shields.io/badge/Explore-Live_Portfolio-047857?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio"/>
 </a>
 <a href="https://github.com/ayushidabaas512-droid">
