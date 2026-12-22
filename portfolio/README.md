@@ -31,7 +31,7 @@ The GitHub Actions workflow publishes the contents of this folder to GitHub Page
 
 **One-time setup required:** in this repository, open **Settings → Pages → Build and deployment → Source**, select **GitHub Actions**, and save. The workflow cannot enable Pages automatically because the connected GitHub integration does not have repository-administration permission. After saving, go to **Actions → Deploy portfolio to GitHub Pages** and run the workflow (or push a change under `portfolio/`).
 
-Expected site address: https://ayushidabaas512-droid.github.io/
+Expected project Pages address: https://ayushidabaas512-droid.github.io/ayushidabaas512-droid/
 
 ## Accuracy and privacy
 
