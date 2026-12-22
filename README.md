@@ -14,6 +14,9 @@
 
 <br/>
 
+<a href="https://ayushidabaas512-droid.github.io/">
+  <img src="https://img.shields.io/badge/Explore-Live_Portfolio-047857?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio"/>
+</a>
 <a href="https://github.com/ayushidabaas512-droid">
   <img src="https://img.shields.io/badge/GitHub-Profile-064E3B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
 </a>
@@ -75,13 +78,11 @@ A relational database project using book, customer and order datasets.
 
 ### 🧾 Expense Tracker — Python
 
-A desktop application project exploring database-backed workflows.
+A private desktop application project exploring database-backed workflows.
 
 - Python desktop UI and local database concepts
 - Expense and budget modules
 - Charts and report utilities
-
-**Tools:** Python · Tkinter · SQLite
 
 <sub>Private repository — not presented as a public demo.</sub>
 
@@ -94,11 +95,9 @@ A desktop application project exploring database-backed workflows.
 
 A project focused on resume creation and job-application support.
 
-- Source snapshot is under review
-- Documentation and safe publication are in progress
-- Features will be listed after verification
-
-**Planned stack:** Next.js · React · TypeScript
+- Application source is being reviewed before publication
+- Documentation is available in the repository
+- Features will be listed after source verification
 
 [View repository →](https://github.com/ayushidabaas512-droid/Resume_Builder)
 
@@ -135,7 +134,7 @@ I'm open to connecting with people working in analytics, business intelligence a
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub- ayushidabaas512--droid-064E3B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayushidabaas512-droid)
+[![GitHub](https://img.shields.io/badge/GitHub-ayushidabaas512--droid-064E3B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayushidabaas512-droid)
 
 <br/>
 
