@@ -20,3 +20,101 @@
 .expense-row i:last-child{width:22%;background:#48d597}
 .expense-row.small-row{margin-top:8px}.expense-row.small-row i{width:55%;opacity:.55}.expense-row.small-row i:last-child{width:18%}
 .private-project-note{cursor:default;color:#a6b7ac;font-size:10px}
+
+
+/* Mobile-first refinements: preserve the desktop design while improving small screens. */
+:where(a,button){-webkit-tap-highlight-color:transparent}
+:where(a,button):focus-visible{outline:2px solid var(--green);outline-offset:4px}
+img,svg,video{max-width:100%;height:auto}
+.project-feature{min-width:0}
+.project-info{min-width:0}
+.project-info h3,.project-info p,.project-info li{overflow-wrap:anywhere}
+
+@media (max-width:760px){
+  .topbar{height:68px;padding-inline:5vw}
+  .brand{font-size:10px;letter-spacing:.12em}
+  .brand-mark{width:33px;height:33px}
+  .section{padding:76px 6vw}
+  .hero{gap:24px;padding-top:68px;padding-bottom:88px}
+  .hero-copy{min-width:0}
+  .hero h1{font-size:clamp(50px,11vw,72px);line-height:1.02}
+  .hero-lede{font-size:14px;max-width:42rem}
+  .hero-art{max-width:470px;height:340px}
+  .section-heading{align-items:flex-start;flex-direction:column;gap:8px}
+  .section-heading h2{font-size:clamp(32px,7vw,44px)}
+  .section-heading p{margin:0;max-width:38rem}
+  .skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .project-feature{grid-template-columns:minmax(0,1fr)}
+  .project-visual{min-height:250px}
+  .project-info{padding:28px clamp(20px,5vw,34px)}
+  .project-info h3{font-size:clamp(27px,6vw,34px);margin-top:22px}
+  .project-info p,.project-info li{font-size:13px}
+  .project-info ul{padding-left:18px}
+  .tech-pills{gap:7px}
+  .tech-pills span{font-size:9px}
+  .project-footnote{gap:12px;flex-wrap:wrap;line-height:1.8}
+  .education-card{flex-wrap:wrap}
+  .edu-year{margin-left:0}
+}
+
+@media (max-width:480px){
+  .topbar{height:64px}
+  .brand{gap:9px;font-size:9px}
+  .menu-toggle{font-size:25px;padding:8px}
+  .nav{top:63px;gap:18px;padding:18px 6vw}
+  .nav a{font-size:13px;padding:5px 0}
+  .nav .nav-cta{padding:9px 13px}
+  .section{padding:64px 5.5vw}
+  .hero{padding-top:58px;padding-bottom:82px}
+  .hero h1{font-size:clamp(46px,12vw,58px);margin:22px 0 18px}
+  .eyebrow{font-size:8px;letter-spacing:.09em}
+  .hero-lede{font-size:13px;line-height:1.75}
+  .hero-actions{display:grid;grid-template-columns:1fr;gap:10px;margin-top:25px}
+  .button{justify-content:space-between;min-height:46px}
+  .hero-meta{font-size:8px;gap:7px;margin-top:28px}
+  .hero-art{height:285px;margin-top:10px}
+  .orbit-one{width:min(78vw,280px);height:185px}
+  .orbit-two{width:min(62vw,220px);height:275px}
+  .data-core{width:128px;height:128px}
+  .core-symbol{font-size:44px}
+  .float-card{padding:10px 12px}
+  .card-a{top:12px}
+  .card-b{width:116px;bottom:38px}
+  .card-c{bottom:12px;left:0;font-size:7px}
+  .art-index{font-size:6px}
+  .scroll-cue{left:5.5vw;bottom:24px;font-size:8px}
+  .section-kicker{font-size:9px;margin-bottom:30px}
+  .about-grid h2,.section-heading h2{font-size:clamp(31px,8vw,40px)}
+  .about-text{font-size:13px}
+  .principles{margin-top:38px}
+  .skill-grid{grid-template-columns:1fr 1fr;gap:8px}
+  .skill-card{min-height:210px;padding:17px 13px}
+  .skill-card h3{font-size:13px}
+  .skill-card p{font-size:9px;line-height:1.6;overflow-wrap:anywhere}
+  .skill-card small{font-size:9px;line-height:1.6}
+  .project-visual{min-height:220px}
+  .book-stack{transform:scale(.84) rotate(-10deg)}
+  .resume-sheet{transform:scale(.9) rotate(-5deg)}
+  .expense-dashboard{max-width:76%;transform:scale(.9) rotate(4deg)}
+  .visual-caption{left:15px;bottom:14px;font-size:8px}
+  .project-info{padding:23px 19px}
+  .project-topline{font-size:7px}
+  .project-info h3{font-size:27px}
+  .project-info p,.project-info li{font-size:12px;line-height:1.75}
+  .tech-pills span{padding:6px 8px;font-size:8px}
+  .text-link{font-size:11px;flex-wrap:wrap}
+  .project-footnote{font-size:8px}
+  .education-card{padding:19px;gap:13px}
+  .education-card h2{font-size:18px}
+  .edu-school{font-size:11px}
+  .contact-content{padding:20px 0 65px}
+  .contact-content h2{font-size:clamp(43px,11vw,60px)}
+  .contact-bottom{font-size:7px;line-height:1.8}
+}
+
+@media (max-width:360px){
+  .skill-grid{grid-template-columns:1fr}
+  .hero h1{font-size:45px}
+  .project-topline{flex-direction:column;align-items:flex-start}
+  .project-visual{min-height:205px}
+}
